@@ -1,4 +1,4 @@
-# STATUS — SSC AI-governance bid, everything in one place (2026-11-05)
+# STATUS — SSC AI-governance bid, everything in one place (2026-11-06)
 
 Zax Analytics is preparing a bid to Shared Services Canada's AI-governance challenge under ISC Call 004,
 which closes **2026-12-22 at 14:00 ET**. The research and bid paperwork for weeks 1–2 are done. The
@@ -64,7 +64,13 @@ and requirement change so results can be replayed and re-opened when a requireme
 - Published-AIA ingest: 32 machine-readable AIAs, each decoded against the tool version that made it.
 - A five-result assessment engine with an append-only journal.
 
-These parts are not wired together yet, and nothing is pushed.
+**2026-11-06:** the DADM controls are now assessed against the published AIAs (31 of 32 fetched), linked
+to register entries by an auditable name/description match: 19 automatic links, **5 ambiguous ones
+awaiting Steven's review** (`planetar-govern link` lists them), 7 with no register counterpart. 18 of 412
+systems carry public DADM evidence at all, which is itself a finding. Amendment detection works: a
+simulated change to DADM 6.3.6 flags that control and 18 systems to reassess (Q3b claim 1's mechanism;
+measuring it on *real* past amendments is still to do). 30 tests. Committed locally (`planetar-govern`
+`496e662`); nothing pushed.
 
 **Build consequences from the solicitation:**
 
@@ -186,6 +192,7 @@ Question 1 matters most. If the environment is not accepted, the Q2 pass/fail ri
 - [ ] Whether Zax has prior-year financial statements.
 - [ ] When to send the enquiry email (by 2026-12-12; earlier is better for question 1).
 - [ ] Whether `planetar-govern` gets a public GitHub remote.
+- [ ] Review the five ambiguous AIA → register links (`controls/aia-links-reviewed.toml` in `planetar-govern`).
 - [ ] Q8 inclusivity and Q7 team content.
 
 ## Not part of the bid: other work on 2026-11-05
