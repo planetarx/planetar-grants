@@ -32,14 +32,14 @@ answers those axes — *not* a pitch deck — is what moves a file. Structure us
 
 | Plan section | Primary sources |
 |---|---|
-| Company / founder / IP | `planetar/04-PORTFOLIO.md` (Applicant, patents, publications); `planetar/docs/submission-record.md` |
-| Technology / built spine | `planetar/02-STRATEGY.md` ("What's actually built"); `planetar/docs/built-services-inventory.md`; `planetar/04-PORTFOLIO.md` (Working code) |
-| Thesis / the model | `planetar/docs/recenter-learned-fusion.md` (SSOT) |
-| R&D project / TRL / milestones | `planetar/docs/recenter-learned-fusion.md`; `planetar/proposal/PRC-7_budget.md` (M1–M6); `planetar/04-PORTFOLIO.md` (TRL evidence) |
-| Impact / benefit to Canada | `planetar/proposal/PRC-3_impact.md` |
-| Market / commercialization | `planetar-market/THESIS.md`; `planetar/MOAT-STRATEGY.md` (venture bridge) |
-| Moat / competition | `planetar/MOAT-STRATEGY.md`; `planetar/02-STRATEGY.md` (Moats section) |
-| Financials | `planetar/proposal/PRC-7_budget.md`; `planetar/docs/compute-estimate.md`; `planetar/docs/submission-record.md` |
+| Company / founder / IP | `planetar/ch13/04-PORTFOLIO.md` (Applicant, patents, publications); `planetar/ch13/docs/submission-record.md` |
+| Technology / built spine | `planetar/ch13/02-STRATEGY.md` ("What's actually built"); `planetar/ch13/docs/built-services-inventory.md`; `planetar/ch13/04-PORTFOLIO.md` (Working code) |
+| Thesis / the model | `planetar/ch13/docs/recenter-learned-fusion.md` (SSOT) |
+| R&D project / TRL / milestones | `planetar/ch13/docs/recenter-learned-fusion.md`; `planetar/ch13/proposal/PRC-7_budget.md` (M1–M6); `planetar/ch13/04-PORTFOLIO.md` (TRL evidence) |
+| Impact / benefit to Canada | `planetar/ch13/proposal/PRC-3_impact.md` |
+| Market / commercialization | `planetar-market/THESIS.md`; `planetar/ch13/MOAT-STRATEGY.md` (venture bridge) |
+| Moat / competition | `planetar/ch13/MOAT-STRATEGY.md`; `planetar/ch13/02-STRATEGY.md` (Moats section) |
+| Financials | `planetar/ch13/proposal/PRC-7_budget.md`; `planetar/ch13/docs/compute-estimate.md`; `planetar/ch13/docs/submission-record.md` |
 | AI Assist / DI Assist fit | `../05-STREAMS-FIT.md` |
 
 ## Key facts captured (for fast reference / reuse)

@@ -53,7 +53,7 @@ So Step 0 is no longer "incorporate," it's "pull the documents an ITA will ask f
       framed under **AI Assist** (deep-learning fusion model) and/or **DI Assist** (dual-use
       maritime surveillance for CAF needs).
 - [ ] Reuse the **IDEaS CH13 spine** as the technical/credibility base: thesis SSOT
-      (`../../planetar/docs/recenter-learned-fusion.md`), architecture, benchmark, built-
+      (`../../planetar/ch13/docs/recenter-learned-fusion.md`), architecture, benchmark, built-
       services inventory, compute estimate.
 - [x] **Business plan drafted** — `business-plan/BUSINESS-PLAN.md` (v0.1, 2026-06-29). Refine
       the `[CONFIRM]` items (working-capital source, cash, project scope) before the ITA meeting.

@@ -116,8 +116,8 @@ When a new opportunity arrives, create `planetar-<name>/` and follow the establi
 ## Working norms specific to this repo
 
 - **Claims must stay auditable — and unsoftened.** Capability claims trace to a repo path,
-  measurement, or citation (`../planetar/docs/built-services-inventory.md`, benchmark doc
-  `../planetar/docs/benchmark-2026-04-27.md`; headline is p50 80–140 ns / p99 400–900 ns). When a
+  measurement, or citation (`../planetar/ch13/docs/built-services-inventory.md`, benchmark doc
+  `../planetar/ch13/docs/benchmark-2026-04-27.md`; headline is p50 80–140 ns / p99 400–900 ns). When a
   draft cites a benchmark, LOC count, or repo path, verify against the actual repo under
   `~/github/`, don't recall from notes.
 - **`[TODO]` placeholders in drafts mark founder-only facts** (contacts, handles, exact budgets,

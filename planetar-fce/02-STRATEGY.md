@@ -1,6 +1,6 @@
 # 02 — Strategy: sovereign compliance-by-design
 
-> Skeleton. CH13 analogue: `planetar/02-STRATEGY.md`. The pitch frame changes from
+> Skeleton. CH13 analogue: `planetar/ch13/02-STRATEGY.md`. The pitch frame changes from
 > "learned fusion platform" to "the sovereign Canadian compliance engine for multi-domain
 > fusion." Keep `THESIS.md` as the binding statement; this file is the persuasion framing.
 

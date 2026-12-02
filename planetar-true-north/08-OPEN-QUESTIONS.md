@@ -68,7 +68,7 @@ sub for airframe integration and flight test? Affects budget split and risk.
 
 ## 🟢 Q10 — Patent language discipline (carry-over)
 Reuse planetar's exact framing: **"applicant-named inventor on US Patent
-10,936,582"** — never "applicant's patent" / "owns." See `../planetar/08-OPEN-QUESTIONS.md` Q9.
+10,936,582"** — never "applicant's patent" / "owns." See `../planetar/ch13/08-OPEN-QUESTIONS.md` Q9.
 
 ---
 **Resolved**

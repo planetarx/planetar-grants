@@ -127,5 +127,5 @@ Under lane (A) this is the offer; under lane (B) it is the part that is already 
 ## Sources
 
 - Challenge text, grid, eligibility, contacts: [`CHALLENGE.md`](CHALLENGE.md)
-- Substrate TRL verification: [`../planetar-diana/FIT.md`](../planetar-diana/FIT.md) (2026-06-22); built inventory `../../planetar/docs/built-services-inventory.md` (2026-05-21)
+- Substrate TRL verification: [`../planetar-diana/FIT.md`](../planetar-diana/FIT.md) (2026-06-22); built inventory `../../planetar/ch13/docs/built-services-inventory.md` (2026-05-21)
 - Prior screens: [`../planetar-fce/FIT.md`](../planetar-fce/FIT.md), [`../planetar-true-north/DECISION-no-bid.md`](../planetar-true-north/DECISION-no-bid.md), [`../planetar-innovation/DECISION-no-bid.md`](../planetar-innovation/DECISION-no-bid.md), [`DECISION-no-bid.md`](DECISION-no-bid.md)

@@ -45,7 +45,7 @@ executed. Conflict detection is the same computation on both.
    benchmarked bus, fused into an entity graph that re-identifies moving objects across sensors
    (`../../planetar-ontology`, 45 tests). Swap vessels for aircraft and AIS for telemetry and the
    live half of the thesis is the demonstrated part. Headline bus latency stays the measured
-   **p50 80–140 ns / p99 400–900 ns** (SHM, `../../planetar/docs/benchmark-2026-04-27.md`).
+   **p50 80–140 ns / p99 400–900 ns** (SHM, `../../planetar/ch13/docs/benchmark-2026-04-27.md`).
 
 ## Build vs. propose (honesty spine)
 

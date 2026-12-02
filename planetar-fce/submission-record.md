@@ -1,7 +1,7 @@
 # CH14 submission record — CP6-144220 (AUTHORITATIVE)
 
 **This file is the authoritative current-state record of the CH14 bid** (the CH13 model:
-`../../planetar/docs/submission-record.md`). Read it before assuming what was or wasn't filed.
+`../../planetar/ch13/docs/submission-record.md`). Read it before assuming what was or wasn't filed.
 
 ## ⟹ AUTHORITATIVE: CP6-144220 — Replacement Submission, filed 2026-07-20 08:15 PM
 

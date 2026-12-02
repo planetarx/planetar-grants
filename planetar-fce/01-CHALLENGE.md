@@ -2,7 +2,7 @@
 
 > Authoritative outcome text: [`CHALLENGE.md`](CHALLENGE.md) (verbatim from the CH14 PDF).
 > This file is the traceability spine for `MC-2_alignment.md` and `PRC-6_desired_outcomes.md`
-> — keep all three consistent (the CH13 analogue is `planetar/docs/cfp6-alignment-matrix.md`).
+> — keep all three consistent (the CH13 analogue is `planetar/ch13/docs/cfp6-alignment-matrix.md`).
 
 ## Essential Outcomes (MUST — pass/fail, drive MC-2)
 

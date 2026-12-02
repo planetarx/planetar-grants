@@ -3,7 +3,7 @@
 > Ocean Networks Canada (UVic, Victoria) is the highest-value *local* relationship on the
 > brainstorm — it compounds into Mitacs, Ocean Supercluster, and research-framed grants
 > ([`../04-ocean-maritime.md`](../04-ocean-maritime.md)). Keep it warm, specific, honest.
-> **Honesty guardrail (from `planetar/04-PORTFOLIO.md`):** claim the *co-authorship on
+> **Honesty guardrail (from `planetar/ch13/04-PORTFOLIO.md`):** claim the *co-authorship on
 > NEPTUNE Canada data*; do **not** claim paid RA work or an "Orchive for Dewey" — those
 > aren't audit-supported.
 > `[TODO]` = fill before sending. Find a contact via onc.uvic.ca (data services /

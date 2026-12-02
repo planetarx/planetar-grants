@@ -113,7 +113,7 @@ Every headline claim → an auditable source (this is the credibility play):
 
 | Claim | Source |
 |---|---|
-| ns bus | `planetar-broker` + `planetar/docs/benchmark-2026-04-27.md` |
+| ns bus | `planetar-broker` + `planetar/ch13/docs/benchmark-2026-04-27.md` |
 | 4 live/real detectors | `planetar-ais` · `planetar-sat` · `planetar-eo` · `planetar-acoustic` |
 | Cross-sensor re-ID (demonstrated) | `planetar-ontology/tools/demo-reid.ts`; verified 2026-06 (`DEMO.md`) |
 | Entity-resolution IP | US Patent 10,936,582 (applicant *named inventor*) |

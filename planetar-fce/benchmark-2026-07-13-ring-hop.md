@@ -2,7 +2,7 @@
 
 **Purpose:** make the CH14 narratives' latency claim literally true on planetar-broker itself
 (Q7, `08-OPEN-QUESTIONS.md`). Until this run, the headline p50 80–140 ns / p99 400–900 ns was the
-predecessor `zbroker0`'s measurement (`../../planetar/docs/benchmark-2026-04-27.md`).
+predecessor `zbroker0`'s measurement (`../../planetar/ch13/docs/benchmark-2026-04-27.md`).
 
 ## Result — headline bracket (four clean runs)
 

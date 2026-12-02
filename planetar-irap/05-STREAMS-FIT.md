@@ -24,7 +24,7 @@ and is the strongest argument for pursuing IRAP.
 - AI Assist funds **testing & validation of AI** — planetar's hard problems (calibrated
   uncertainty, explainability, dark-vessel identity resolution) are validation-heavy R&D.
 - The **"computing resources / AI tools"** benefit is materially useful — training cross-modal
-  models needs compute (cf. `../../planetar/docs/compute-estimate.md`, the $18K backing).
+  models needs compute (cf. `../../planetar/ch13/docs/compute-estimate.md`, the $18K backing).
 
 **Angle to lead with:** the **novel fusion model itself** is the science (the same framing as
 IDEaS PRC-2 novelty) — *not* the message bus, *not* heuristic log-score+threshold fusion.

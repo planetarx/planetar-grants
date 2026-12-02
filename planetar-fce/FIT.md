@@ -130,4 +130,4 @@ compliance-by-design).
 
 - Challenge text + facts: [`CHALLENGE.md`](CHALLENGE.md)
 - Prior no-bid rationale (the software-Essentials bar): [`../planetar-true-north/DECISION-no-bid.md`](../planetar-true-north/DECISION-no-bid.md), [`../planetar-innovation/DECISION-no-bid.md`](../planetar-innovation/DECISION-no-bid.md)
-- planetar substrate + CH13 reuse: `../../planetar/docs/submission-record.md`, `../../planetar/docs/recenter-learned-fusion.md`, `../../planetar-market` (ODRL policy)
+- planetar substrate + CH13 reuse: `../../planetar/ch13/docs/submission-record.md`, `../../planetar/ch13/docs/recenter-learned-fusion.md`, `../../planetar-market` (ODRL policy)

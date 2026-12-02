@@ -361,8 +361,8 @@ seek a bridge to seed payroll.]`**
 - **Open-source repos** (GitHub, audit-tagged `submission-2026-05-30`): planetar-broker,
   zmesg, planetar-ais, planetar-sat, planetar-eo, planetar-acoustic, planetar-ontology,
   planetar-registry, planetar-ui.
-- **Benchmark:** `planetar/docs/benchmark-2026-04-27.md` (SHM p50 80–140 ns / p99 400–900 ns).
+- **Benchmark:** `planetar/ch13/docs/benchmark-2026-04-27.md` (SHM p50 80–140 ns / p99 400–900 ns).
 - **Publications:** Sattar et al. 2011 (IEEE PacRim); ORCA-SLANG (Interspeech 2021); Ness,
-  Walters, Lyon (2012); and others (full list: `planetar/04-PORTFOLIO.md`).
+  Walters, Lyon (2012); and others (full list: `planetar/ch13/04-PORTFOLIO.md`).
 - **Background patents (named-inventor, Salesforce-assigned):** US 10,936,582 B2; US 11,442,952 B2.
 - **Filed DND proposal:** IDEaS CFP6 Challenge 13, CP6-132484 (2026-06-01), TRL 2→3.

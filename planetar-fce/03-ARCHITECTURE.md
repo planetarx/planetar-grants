@@ -1,8 +1,8 @@
 # 03 — FCE architecture (the compliance layer on the bus)
 
-> Skeleton. The CH13 analogue is `planetar/03-ARCHITECTURE.md` (5-layer reference
+> Skeleton. The CH13 analogue is `planetar/ch13/03-ARCHITECTURE.md` (5-layer reference
 > architecture) — **reuse the substrate description, add the FCE as a new enforcement
-> layer.** Diagrams go in a future `docs/` (mirror `planetar/docs/architecture-diagrams.md`).
+> layer.** Diagrams go in a future `docs/` (mirror `planetar/ch13/docs/architecture-diagrams.md`).
 
 ## The one-line architecture
 

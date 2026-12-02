@@ -21,7 +21,7 @@ Only **one repo needs relicensing**; everything else already matches the decisio
 | `planetar-ui / ais / sat / eo / acoustic` | AGPL-3.0 | AGPL-3.0 | none ✓ |
 | `planetar-ontology / registry` | **no LICENSE** | AGPL-3.0 | **Add LICENSE** (currently public but "all rights reserved") |
 
-> **Note vs. `planetar/MOAT-STRATEGY.md` (2026-05-19).** That doc's stance was a *thin
+> **Note vs. `planetar/ch13/MOAT-STRATEGY.md` (2026-05-19).** That doc's stance was a *thin
 > open layer* — envelope public, "bus internals, detectors, fusion, ontology **closed**."
 > D2 is a **deliberate shift to openness** (AGPL-open the platform, permissive-open the
 > bus) in exchange for adoption. It stays moat-compatible because **AGPL is

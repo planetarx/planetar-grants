@@ -39,7 +39,7 @@ before acting.** Deadline: **2026-07-02** (portal cards say "Submission ends Jul
 
 ## What transfers from the CH13/CH14 spine (lift-and-adapt)
 
-- One-pager, architecture, **benchmark report** (`planetar/docs/benchmark-2026-04-27.md`), patent
+- One-pager, architecture, **benchmark report** (`planetar/ch13/docs/benchmark-2026-04-27.md`), patent
   framing, applicant bio, dual-use posture, GBA+/ethics language — all reusable.
 - Do **not** reuse CH13's learned-fusion thesis or CH14's compliance-substrate thesis verbatim —
   DIANA's hero is the demonstrated fusion + re-ID capability ([THESIS.md](THESIS.md)).

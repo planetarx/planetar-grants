@@ -1,7 +1,7 @@
 # Thesis: compliance-by-design is the science of the 1a (SSOT)
 
 > **This file is the single source of truth all CH14 narratives must match** — the
-> CH14 analogue of `planetar/docs/recenter-learned-fusion.md`. If a narrative drifts
+> CH14 analogue of `planetar/ch13/docs/recenter-learned-fusion.md`. If a narrative drifts
 > from this framing, fix the narrative. Decision basis: [`FIT.md`](FIT.md) + the CH14
 > challenge text [`CHALLENGE.md`](CHALLENGE.md).
 

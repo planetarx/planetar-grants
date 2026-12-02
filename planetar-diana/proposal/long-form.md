@@ -65,7 +65,7 @@ The entity-resolution approach is grounded in the applicant's prior art: **named
 Patent 10,936,582** (entity resolution across distributed systems; Salesforce-assigned, one of 19
 named inventors). The nanosecond bus is a measured capability, not an aspiration:
 **p50 ≈ 80–140 ns, p99 ≈ 400–900 ns** shared-memory message latency (1M-message benchmark; full
-report in `planetar/docs/benchmark-2026-04-27.md`).
+report in `planetar/ch13/docs/benchmark-2026-04-27.md`).
 
 ## Technical — Feasibility
 
@@ -74,7 +74,7 @@ validation, not invention.
 
 - **Already integrated & verified** (TRL 4): AIS → bus → bridge → analyst shell, on two live
   theatres (Victoria, BC and the Strait of Hormuz), with dark-vessel AIS-drop behaviour on a live
-  map (`planetar/HANDOFF-DEMO.md`, verified 2026-05-19); SAR → bus → shell channel; the entity
+  map (`planetar/ch13/docs/archive/HANDOFF-DEMO-2026-05-19.md`, verified 2026-05-19); SAR → bus → shell channel; the entity
   graph verified live against the running bus (`planetar-ontology`, 30 tests); and
   **cross-sensor re-identification (SAR + EO) of a dark vessel demonstrated end-to-end** through the
   entity graph, surfaced in the analyst shell's entity-graph and map views
@@ -99,12 +99,12 @@ Every capability claim is auditable against a public repo, a measurement, or a c
 
 | Claim | Evidence |
 |---|---|
-| Nanosecond bus | `planetar-broker` (~1.4k LOC C11, WAL, tests); benchmark `planetar/docs/benchmark-2026-04-27.md` |
+| Nanosecond bus | `planetar-broker` (~1.4k LOC C11, WAL, tests); benchmark `planetar/ch13/docs/benchmark-2026-04-27.md` |
 | Four live/real sensor domains | `planetar-ais`, `planetar-sat` (real Sentinel-1), `planetar-eo` (live cams), `planetar-acoustic` (live hydrophone) |
 | Cross-sensor re-ID | `planetar-ontology` (30 tests; dark-vessel kinematic rule; live-verified) |
 | Cross-sensor re-ID **demonstrated** | SAR + EO re-acquire one dark vessel end-to-end; field-level provenance fused (AIS+EO); `planetar-ontology/tools/demo-reid.ts`, verified 2026-06 (`planetar-diana/DEMO.md`) |
 | Normalized provenance envelope | `zmesg` (UUIDv7 + ns ts + correlation/causation) |
-| Integrated end-to-end | `planetar/HANDOFF-DEMO.md` (verified two-theatre live demo) |
+| Integrated end-to-end | `planetar/ch13/docs/archive/HANDOFF-DEMO-2026-05-19.md` (verified two-theatre live demo) |
 | Entity-resolution prior art | US Patent 10,936,582 (applicant named inventor) |
 | Applicant track record | Bioacoustic ML on Ocean Networks Canada / NEPTUNE data (Sattar et al., IEEE PacRim 2011); Orchive / ORCA-SLANG (Interspeech 2021) |
 

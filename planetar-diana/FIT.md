@@ -32,7 +32,7 @@ TRL 5 = validated in a **relevant environment** (real-world-representative data/
 
 **Integration — verified vs. gap:**
 - ✅ **End-to-end verified**: AIS → broker → bridge → UI, two live theatres, dark-vessel AIS-drop
-  on a live map (`planetar/HANDOFF-DEMO.md`, "done and verified", 2026-05-19).
+  on a live map (`planetar/ch13/docs/archive/HANDOFF-DEMO-2026-05-19.md`, "done and verified", 2026-05-19).
 - ✅ SAR → broker → UI channel; bus ↔ ontology verified live per phase.
 - ✅ **Gap 1 — CLOSED (code) 2026-06-23.** The fused entity graph + re-ID is now surfaced in the
   shell: added `OntologyClient.getLinks()` and a "Re-identified · N cross-sensor matches" block per

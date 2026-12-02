@@ -6,7 +6,7 @@ chokepoint), so the load-bearing third-party references are **policy/rights lang
 & cross-domain standards, and data-provenance standards** — not the learned-fusion references of CH13.
 
 > **Verification status.** A-series (applicant pubs/patents) reused verbatim from CH13
-> (`../../planetar/06-REFERENCES.md`), verified there against the PhD thesis appendix + Google Patents.
+> (`../../planetar/ch13/06-REFERENCES.md`), verified there against the PhD thesis appendix + Google Patents.
 > **Third-party standards (P/S/B series) web-verified 2026-06-22** for exact document number, title, and
 > date — except **S4 (Bell-LaPadula)**, a textbook-canonical MITRE report not re-checked this pass.
 > Two standing caveats before a narrative leans on them: (1) **STANAG 4774/4778 full text is NOT
@@ -19,7 +19,7 @@ chokepoint), so the load-bearing third-party references are **policy/rights lang
 
 ## Applicant publications & patents (pedigree — cited in MC-1, PRC-1, PRC-2, PRC-4)
 
-Reused subset from CH13 (full list + verification notes: `../../planetar/06-REFERENCES.md`). Only the
+Reused subset from CH13 (full list + verification notes: `../../planetar/ch13/06-REFERENCES.md`). Only the
 entries CH14 leans on are carried here; keys are identical to CH13 so cross-references stay stable.
 
 ### A1 — Maritime / hydrophone (the ONC anchor) — *PRC-2 pedigree*
@@ -130,7 +130,7 @@ ingestion-to-output lineage for compliance review / forensic analysis / accredit
 
 ## Systems & messaging (the chokepoint + WAL audit-spine — cited in PRC-4, 03-ARCHITECTURE)
 
-Reused from CH13 (`../../planetar/06-REFERENCES.md` B-series, verified there). These ground the
+Reused from CH13 (`../../planetar/ch13/06-REFERENCES.md` B-series, verified there). These ground the
 "ns-scale chokepoint + append-only log as audit/lineage spine" feasibility argument.
 
 ### B1 — Ultra-low-latency messaging (the chokepoint lineage)
